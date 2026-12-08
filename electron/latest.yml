@@ -1,8 +1,8 @@
-version: 1.0.16
+version: 1.0.17
 files:
-  - url: https://github.com/retem91/sheetrus-releases/releases/download/electron-v1.0.16/sheetrus-win-release-1.0.16.exe
-    sha512: H7bhEwsBe1AI/HkFe70vYW0oo7v3vzA3TRT8LfobL+iiAkZ9GtmQVRry8SgCCGBQIZUHVDiuiuAIHuitGBW1lA==
-    size: 117976919
-path: sheetrus-win-release-1.0.16.exe
-sha512: H7bhEwsBe1AI/HkFe70vYW0oo7v3vzA3TRT8LfobL+iiAkZ9GtmQVRry8SgCCGBQIZUHVDiuiuAIHuitGBW1lA==
-releaseDate: 2026-12-03T02:19:44.696Z
+  - url: https://github.com/retem91/sheetrus-releases/releases/download/electron-v1.0.17/sheetrus-win-release-1.0.17.exe
+    sha512: H0J6fLbHjMHmSjAImJVe75XOpTnDsxBv7zRE3rO2g3NGRCFYtgJZ95xhtjm0ET7+WxqXNLS4+vAn2jR4+uGnpQ==
+    size: 118125068
+path: sheetrus-win-release-1.0.17.exe
+sha512: H0J6fLbHjMHmSjAImJVe75XOpTnDsxBv7zRE3rO2g3NGRCFYtgJZ95xhtjm0ET7+WxqXNLS4+vAn2jR4+uGnpQ==
+releaseDate: 2026-12-08T11:29:40.857Z
